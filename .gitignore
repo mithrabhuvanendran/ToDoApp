@@ -1,0 +1,13 @@
+# logs
+logs
+*.logs
+
+# Node modules
+frontend/vite-project/node_modules/
+backend/node_modules/
+
+# Environment variable
+frontend/vite-project/.env
+backend/.env
+
+.DS_Store
